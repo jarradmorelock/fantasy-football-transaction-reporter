@@ -1,9 +1,10 @@
 {
   "leagues": {
     "ballad_of_broken_hearts": {
-      "last_seen_ms": 1795795213242,
+      "last_seen_ms": 1795881619039,
       "seen_at_last_ms": [
-        "1431710677445144576"
+        "1432098000141815808",
+        "1432146697407954944"
       ]
     },
     "best_characters_dynasty": {
