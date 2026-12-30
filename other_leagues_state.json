@@ -1,10 +1,9 @@
 {
   "leagues": {
     "ballad_of_broken_hearts": {
-      "last_seen_ms": 1798300827859,
+      "last_seen_ms": 1798646974785,
       "seen_at_last_ms": [
-        "1442405725857943552",
-        "1442534070230736896"
+        "1443982963669762048"
       ]
     },
     "best_characters_dynasty": {
@@ -20,9 +19,11 @@
       ]
     },
     "free_ironbound_sixteen": {
-      "last_seen_ms": 1798128123095,
+      "last_seen_ms": 1798646484271,
       "seen_at_last_ms": [
-        "1441826543536963584"
+        "1442286124117557248",
+        "1443808350373421056",
+        "1443820570524274688"
       ]
     },
     "nine_five": {
